@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+data/Kodak24/
+data/McMaster18/
+data/Set14/
+data/SIDD/
+data/FMD/
+outputs/
+*.mat
+*.npy
+*.png
+*.tif
+*.tiff
+*.log

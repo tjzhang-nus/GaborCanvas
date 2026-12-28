@@ -1,0 +1,12 @@
+# SIDD training configuration.
+steps: 16531            # four epochs
+checkpoint_step: 15500  # step whose weights are saved as model.pt
+crop: 128
+atoms: 96
+width: 48
+accumulate: 22
+gamma: 2.2
+frame_lr: 1.0e-5
+threshold_lr: 2.0e-4
+save_every: 25
+seed: 42
